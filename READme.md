@@ -128,18 +128,8 @@ Users can switch models from the Settings page.
 
 # 🖼 Screenshots
 
-> Add screenshots after uploading them.
+<img width="1366" height="768" alt="analysis" src="https://github.com/user-attachments/assets/592198c9-c7f1-43b5-b0a8-a26ba2526857" />
 
-| Page | Screenshot |
-|------|------------|
-| Home | docs/images/home.png |
-| Upload | docs/images/upload.png |
-| Dashboard | docs/images/dashboard.png |
-| Analysis | docs/images/analysis.png |
-| Chat | docs/images/chat.png |
-| Job Match | docs/images/jobmatch.png |
-| Reports | docs/images/report.png |
-| Resume History | docs/images/history.png |
 
 ---
 
