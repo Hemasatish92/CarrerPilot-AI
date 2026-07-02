@@ -128,7 +128,8 @@ Users can switch models from the Settings page.
 
 # 🖼 Screenshots
 
-<img width="1366" height="768" alt="analysis" src="https://github.com/user-attachments/assets/592198c9-c7f1-43b5-b0a8-a26ba2526857" />
+
+It is in docs/images
 
 
 ---
